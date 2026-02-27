@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local dev tool data
+.claude/
+.playwright-mcp/
+
+# Debug screenshots (Playwright test artifacts)
+playwright_test/
+*.png
+*.jpeg
+*.jpg
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

@@ -12,7 +12,7 @@
 - [x] `src/types/index.ts` に全共通型定義を記述
 - [x] `index.html` に canvas 配置
 - [x] `npm run dev` で空のPhaser画面が表示されることを確認（Playwright で確認済み）
-- [ ] GitHubリポジトリ作成・初回コミット
+- [x] GitHubリポジトリ作成・初回コミット
 
 **完了条件**: `npm run dev` でブラウザに Phaser.js 画面が表示される ✅ 確認済み
 
@@ -111,14 +111,14 @@
 
 ## Phase 5: デプロイ
 
-- [ ] `vite.config.ts` の `base` パス設定（GitHub Pages対応）
-- [ ] `npm run build` エラーなし確認
-- [ ] GitHub Actions CI/CD設定
-  - [ ] プッシュ時に `npm run test` 自動実行
-  - [ ] mainブランチへのマージ時にデプロイ自動化
-- [ ] GitHub Pages または Netlify へデプロイ
-- [ ] 公開URLで動作確認（スマホブラウザ含む）
-- [ ] `README.md` 作成（ゲーム説明・操作方法・開発方法）
+- [x] `vite.config.ts` の `base` パス設定（GitHub Pages対応）
+- [x] `npm run build` エラーなし確認
+- [x] GitHub Actions CI/CD設定
+  - [x] プッシュ時に `npm run test` 自動実行
+  - [x] mainブランチへのマージ時にデプロイ自動化
+- [x] GitHub Pages へデプロイ（https://kkksssyyy.github.io/RegShooter/）
+- [x] 公開URLで動作確認（Playwright確認済み）
+- [x] `README.md` 作成（ゲーム説明・操作方法・開発方法）
 
 **完了条件**: 公開URLでゲームがプレイできる
 
@@ -141,9 +141,9 @@
 
 | Phase | 状態 | 完了条件 |
 |-------|------|---------|
-| Phase 0: セットアップ | ✅ 完了（GitHub除く） | `npm run dev` でPhaser画面表示 |
+| Phase 0: セットアップ | ✅ 完了 | `npm run dev` でPhaser画面表示 |
 | Phase 1: コアロジック | ✅ 完了 | `npm run test` 全パス (46テスト) |
 | Phase 2: ゲームメカニクス | ✅ 完了 | ブラウザで60秒プレイ可能（Playwright確認済み） |
 | Phase 3: フルフロー | ✅ 完了 | Title→3ステージ→GameOver動作 |
 | Phase 4: ポリッシュ | ✅ 完了 | 爽快感ある演出 |
-| Phase 5: デプロイ | ⬜ 未着手 | 公開URLで動作 |
+| Phase 5: デプロイ | ✅ 完了 | 公開URLで動作 |
